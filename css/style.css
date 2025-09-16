@@ -1,0 +1,466 @@
+/* first font */
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+/* Naruto sans */
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+/* tageschrif */
+@import url('https://fonts.googleapis.com/css2?family=Tagesschrift&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+.container {
+    width: 100%;
+    max-width: 1540px;
+    margin: auto;
+    padding: 10px 10px;
+    overflow-x: hidden;
+}
+
+header {
+    width: 100%;
+    height: 55px;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    padding: 15px 85px;
+}
+
+.logo {
+    width: 131px;
+    height: 31px;
+    font-weight: 400;
+    font-size: 26px;
+    font-family: "Ubuntu", sans-serif;
+    color: rgba(11, 65, 65, 1);
+}
+
+nav ul {
+    width: 381px;
+    height: 46px;
+    font-family: "Nunito Sans", sans-serif;
+    display: flex;
+    align-items: center;
+    gap: 55px;
+    font-weight: 600;
+    font-size: 16px;
+    padding: 30px 5px;
+    position: absolute;
+    right: 150px;
+}
+
+a {
+    color: rgba(11, 65, 65, 1);
+
+}
+
+.btn {
+    width: 163px;
+    height: 46px;
+    border-radius: 124px;
+    border: none;
+    background-color: rgba(11, 65, 65, 1);
+    color: rgba(255, 204, 188, 1);
+}
+
+main {
+    width: 100%;
+    max-width: 1440px;
+    height: 800px;
+    position: relative;
+}
+
+.mains_h1 {
+    width: 747px;
+    height: 256px;
+    font-size: 120px;
+    font-weight: 400;
+    color: rgba(255, 204, 188, 1);
+    position: absolute;
+    top: 90px;
+    left: 434px;
+    font-family: "Ubuntu", sans-serif;
+    z-index: 1;
+}
+
+span {
+    color: rgba(11, 65, 65, 1);
+}
+
+.hourece {
+    position: absolute;
+    top: 104px;
+    left: 60px;
+}
+
+.iamge {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: rgba(255, 204, 188, 0.67);
+    position: absolute;
+    top: 90px;
+    left: 50px;
+}
+
+.iamge::after {
+    content: "";
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: rgba(255, 204, 188, 0.632);
+    position: absolute;
+    top: 240px;
+    left: 210px;
+}
+
+.iamge::before {
+    content: "";
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: rgba(255, 204, 188, 0.266);
+    position: absolute;
+    top: 390px;
+}
+
+.images2::after {
+    content: "";
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: rgba(255, 204, 188, 0.868);
+    position: absolute;
+    top: 590px;
+    left: 1100px;
+}
+
+.images2::before {
+    content: "";
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: rgba(255, 204, 188, 0.578);
+    position: absolute;
+    top: 290px;
+    left: 1400px;
+
+}
+
+/* section start */
+section {
+    width: 100%;
+    max-width: 1570px;
+    height: 700px;
+    padding: 0px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(255, 202, 189);
+    position: relative;
+}
+
+.h {
+    width: 100%;
+    height: 192px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: aliceblue;
+}
+
+.section_h {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-size: 80px;
+    position: absolute;
+    top: 90px;
+}
+
+.section_paragraf {
+    width: 747px;
+    height: 192px;
+    font-family: "Nunito Sans", sans-serif;
+    position: absolute;
+    top: 300px;
+    font-weight: 400;
+    font-size: 24px;
+}
+
+.section_paragraf_2 {
+    width: 747px;
+    height: 192px;
+    font-family: "Nunito Sans", sans-serif;
+    position: absolute;
+    top: 470px;
+    font-weight: 400;
+    font-size: 24px;
+}
+
+.image_3 {
+    width: 250px;
+    height: 150px;
+    position: absolute;
+    top: 490px;
+    filter: blur(2px);
+    left: 75px;
+    transform: rotate(25deg);
+}
+
+.image_4 {
+    position: absolute;
+    top: 10px;
+    filter: blur(2px);
+    left: 195px;
+}
+
+.image_5 {
+    filter: blur(2px);
+}
+
+.image_6 {
+    position: absolute;
+    top: 90px;
+    right: 90px;
+    filter: blur(2px);
+}
+
+.image_7 {
+    position: absolute;
+    top: 290px;
+    filter: blur(2px);
+}
+
+.image_8 {
+    position: absolute;
+    top: 490px;
+    right: 90px;
+    filter: blur(2px);
+}
+
+/* section end */
+/* section start */
+.section {
+    width: 100%;
+    padding: 15px 15px;
+    max-width: 1540px;
+    height: 760px;
+    background-color: rgba(11, 65, 65, 1);
+    display: flex;
+    position: relative;
+}
+
+.text {
+    width: 479px;
+    height: 597px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 10px 95px;
+}
+
+.image_9 {
+    position: absolute;
+    right: -4px;
+    top: -40px;
+}
+
+.second_h {
+    font-weight: 900;
+    font-size: 48px;
+    font-family: "Nunito Sans", sans-serif;
+    color: rgba(255, 204, 188, 1);
+}
+
+.second_paragraf {
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    color: rgba(255, 204, 188, 1);
+}
+
+.btn2 {
+    margin-top: 35px;
+    width: 291px;
+    height: 54px;
+    border: 2px solid rgba(255, 204, 188, 1);
+    border-radius: 55px;
+    background-color: transparent;
+    color: rgba(255, 204, 188, 1);
+}
+
+/* second_end */
+/* third start */
+.third_section {
+    width: 100%;
+    max-width: 1500px;
+    height: 700px;
+    display: flex;
+    align-items: center;
+    padding: 0px 35px;
+    justify-content: space-between;
+}
+
+.third_text {
+    width: 720px;
+    height: 664px;
+    padding: 110px 0px;
+
+}
+
+.texts_h {
+    width: 464px;
+    height: 400px;
+}
+
+.third_h {
+    width: 317px;
+    height: 144px;
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 900;
+    font-size: 68px;
+    color: rgba(255, 204, 188, 0.632);
+}
+
+.third_paragraf {
+    width: 464px;
+    height: 224px;
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    margin-top: 52px;
+    padding: 0px 10px;
+    color: rgba(11, 65, 65, 1);
+}
+
+.icon {
+    display: flex;
+    margin-top: 49px;
+    align-items: center;
+    gap: 30px;
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    color: rgba(11, 65, 65, 1);
+}
+
+/* third_section end */
+/* fourth start */
+.fourth_section {
+    width: 100%;
+    max-width: 1440px;
+    height: 700px;
+    display: flex;
+}
+
+.fourth_text {
+    width: 720px;
+    height: 576px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.fourth_text_h {
+    width: 464px;
+    height: 400px;
+    padding: 0px 105px;
+}
+
+.fourth_h {
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 900;
+    font-size: 48px;
+    color: rgba(11, 65, 65, 1);
+}
+
+.fourth_paragraf {
+    width: 464px;
+    height: 224px;
+    margin-top: 35px;
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    color: rgba(11, 65, 65, 1);
+}
+
+/* fourth_section end */
+/* footer start */
+footer {
+    width: 100%;
+    max-width: 1580px;
+    height: 700px;
+    background-color: rgba(11, 65, 65, 1);
+    position: relative;
+}
+
+.footer_text {
+    width: 100%;
+    max-width: 1440px;
+    height: 313px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer_h {
+    width: 640px;
+    height: 192px;
+    font-weight: 900;
+    font-size: 80px;
+    position: absolute;
+    top: 190px;
+    left: 457px;
+    color: rgba(255, 204, 188, 1);
+    font-family: "Tagesschrift", system-ui;
+}
+
+.icons {
+    border: none;
+    display: flex;
+    gap: 20px;
+    position: absolute;
+    top: 500px;
+
+}
+
+.icon_btn {
+    width: 264px;
+    height: 82px;
+    display: flex;
+    align-items: center;
+    background-color: transparent;
+    border-radius: 300px;
+    padding: 0px 40px;
+}
+
+.a2 {
+    color: rgba(255, 204, 188, 1);
+}
+
+.cornelia {
+    width: 169px;
+    height: 54px;
+    position: absolute;
+    left: 50px;
+    top: 605px;
+}
+
+.cornelia_h {
+    font-family: "Tagesschrift", system-ui;
+    font-weight: 400;
+    font-size: 20px;
+    color: rgba(255, 204, 188, 1);
+}
+
+.cornelia_p {
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    color: rgba(255, 204, 188, 1);
+}
